@@ -18,11 +18,11 @@ BFH requires IT administrators to manage employees within their assigned departm
 
 ## Access Control Validation
 
-| Test Case                          | Result             |
-| ---------------------------------- | ------------------ |
-| Dynamic HR user membership         | Passed             |
-| Modify HR employee properties      | Passed             |
-| Modify Finance employee properties | Denied as expected |
+| Test Case                                     | Result             |
+| ----------------------------------            | ------------------ |
+| Dynamic HR user membership                    | Passed             |
+| Modify HR employee properties                 | Passed             |
+| Modify Active Directory employee properties   | Denied as expected |
 
 ## Evidence
 
