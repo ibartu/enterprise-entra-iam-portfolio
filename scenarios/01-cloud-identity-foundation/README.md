@@ -53,6 +53,14 @@ Developed a PowerShell script supporting:
 - No hardcoded credentials
 - Password change required at first sign-in
 
+### Emergency Access Accounts
+
+- Created two cloud-only emergency administrator accounts.
+- Assigned the Global Administrator role.
+- Configured Microsoft Authenticator MFA.
+- Verified administrative access for the accounts.
+
+
 ## Testing
 
 | Test Case                            | Result |
