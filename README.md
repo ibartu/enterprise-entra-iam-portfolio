@@ -35,7 +35,7 @@ Each scenario will cover:
 | Lab | Description | Status |
 |---|---|---|
 | [LAB-01 — Cloud Identity Foundation](scenarios/01-cloud-identity-foundation/) | User and group management, Microsoft Graph integration, and automated employee provisioning | Completed |
-
+| [LAB-02 — RBAC & Administrative Units](scenarios/02-rbac-administrative-units/) | Dynamic Administrative Units, scoped RBAC, least-privilege administration, and access validation | Completed |
 ## Project Status
 
 🚧 In Progress — Additional enterprise identity scenarios are under development.
