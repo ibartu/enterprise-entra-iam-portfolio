@@ -22,7 +22,7 @@ The proposed architecture focuses on enterprise Identity and Access Management (
 
 ## 2. Hybrid Identity Architecture
 
-BFH operates an on-premises Active Directory environment consisting of five AD domains.
+The proposed BFH architecture includes a single on-premises Active Directory domain integrated with Microsoft Entra ID.
 
 Microsoft Entra ID will provide centralized cloud identity services while maintaining integration with existing on-premises identity systems.
 
@@ -228,10 +228,17 @@ The enterprise architecture will be validated through a smaller lab environment 
 
 ### Phase 1 — Cloud Identity Foundation
 
-- Microsoft Entra ID tenant configuration
-- Users, groups, and administrative roles
+**LAB-01 — Completed**
+- Cloud-only user and security group management
+- Microsoft Graph PowerShell integration
+- Automated employee provisioning
+- Department-based security group assignment
+- Duplicate operation prevention
+- Group membership verification
+
+**Additional Foundation Capabilities**
+- Administrative roles and RBAC
 - Authentication and security baseline
-- Microsoft Graph connectivity
 
 ### Phase 2 — Hybrid Identity
 

@@ -64,6 +64,3 @@ Developed a PowerShell script supporting:
 | Detect existing group membership     | Passed |
 | Verify group membership              | Passed |
 
-## Next Steps
-
-Extend identity lifecycle automation and explore advanced Microsoft Entra ID governance and security capabilities.

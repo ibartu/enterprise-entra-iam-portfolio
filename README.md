@@ -30,12 +30,15 @@ Each scenario will cover:
 5. Testing and validation
 6. Lessons learned
 
+## Hands-on Labs
+
+| Lab | Description | Status |
+|---|---|---|
+| [LAB-01 — Cloud Identity Foundation](scenarios/01-cloud-identity-foundation/) | User and group management, Microsoft Graph integration, and automated employee provisioning | Completed |
+
 ## Project Status
 
-🚧 **In Progress — Initial Setup**
-
-Scenarios and implementation evidence will be added progressively as the lab environment is developed.
-
+🚧 In Progress — Additional enterprise identity scenarios are under development.
 ## Author
 
 **Ibrahim Bartu**
